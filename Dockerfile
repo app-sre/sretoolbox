@@ -1,5 +1,5 @@
 # vi:set ft=dockerfile:
-FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:6a3ac934913b426ccf9a9d8406084e47044ef8da88a6722a3acc60ac990595c3 AS test
+FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:4caf1d592b3f347a86cad75c6193637c523dc6330962bd7c05bedcc4d5e987cd AS test
 COPY --from=ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f /uv /bin/uv
 COPY LICENSE /licenses/
 
