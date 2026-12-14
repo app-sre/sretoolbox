@@ -7,7 +7,7 @@ def identity(x: Any) -> Any:
 
 
 def raiser(*_args: Any, **_kwargs: Any) -> None:
-    raise Exception("Oh noes!")  # ruff: ignore[raise-vanilla-class]
+    raise Exception("Oh noes!")  # ruff: ignore[raise-exception-or-base-exception]
 
 
 def sys_exit_func(arg: str | int | None = None) -> None:
