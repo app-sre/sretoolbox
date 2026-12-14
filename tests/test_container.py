@@ -1,4 +1,4 @@
-# ruff: file-ignore[hardcoded-password-string, hardcoded-password-func-arg, private-member-access, read-whole-file, boolean-positional-value-in-call]
+# ruff: file-ignore[hardcoded-password-string, hardcoded-password-argument, private-member-access, manual-path-read, boolean-positional-value-in-call]
 from __future__ import annotations
 
 # Copyright 2021 Red Hat
